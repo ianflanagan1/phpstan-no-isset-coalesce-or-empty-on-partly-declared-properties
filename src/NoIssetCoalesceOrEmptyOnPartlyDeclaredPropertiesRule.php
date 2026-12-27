@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnUndeclaredProperties;
+namespace IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnPartlyDeclaredProperties;
 
 use Override;
 use PhpParser\Node;
@@ -33,7 +33,7 @@ use PHPStan\Type\UnionType;
  *
  * @implements Rule<Expr>
  */
-final readonly class NoIssetCoalesceOrEmptyOnUndeclaredPropertiesRule implements Rule
+final readonly class NoIssetCoalesceOrEmptyOnPartlyDeclaredPropertiesRule implements Rule
 {
     public function __construct(private ExprPrinter $exprPrinter)
     {

@@ -1,4 +1,4 @@
-# phpstan-no-isset-coalesce-or-empty-on-undeclared-properties
+# phpstan-no-isset-coalesce-or-empty-on-partly-declared-properties
 
 A PHPStan rule that reports `??`, `isset()` and `empty()` on a property that only some of the types its object may have declare.
 
@@ -7,14 +7,14 @@ PHP takes a property the object lacks as a missing value inside these constructs
 ## Installation
 
 ```sh
-composer require --dev ianflanagan1/phpstan-no-isset-coalesce-or-empty-on-undeclared-properties
+composer require --dev ianflanagan1/phpstan-no-isset-coalesce-or-empty-on-partly-declared-properties
 ```
 
 With [phpstan/extension-installer](https://github.com/phpstan/extension-installer) the rule is enabled automatically. Otherwise, include it in your `phpstan.neon`:
 
 ```neon
 includes:
-    - vendor/ianflanagan1/phpstan-no-isset-coalesce-or-empty-on-undeclared-properties/rules.neon
+    - vendor/ianflanagan1/phpstan-no-isset-coalesce-or-empty-on-partly-declared-properties/rules.neon
 ```
 
 Requires PHP 8.3+ and PHPStan 2.4+.

@@ -1,5 +1,5 @@
 {
-    "name": "ianflanagan1/phpstan-no-isset-coalesce-or-empty-on-undeclared-properties",
+    "name": "ianflanagan1/phpstan-no-isset-coalesce-or-empty-on-partly-declared-properties",
     "description": "PHPStan rule reporting ??, isset() and empty() on a property that only some of the value's types declare",
     "type": "phpstan-extension",
     "license": "MIT",
@@ -19,12 +19,12 @@
     },
     "autoload": {
         "psr-4": {
-            "IanFlanagan\\PhpstanRules\\NoIssetCoalesceOrEmptyOnUndeclaredProperties\\": "src/"
+            "IanFlanagan\\PhpstanRules\\NoIssetCoalesceOrEmptyOnPartlyDeclaredProperties\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "IanFlanagan\\PhpstanRules\\NoIssetCoalesceOrEmptyOnUndeclaredProperties\\Tests\\": "tests/"
+            "IanFlanagan\\PhpstanRules\\NoIssetCoalesceOrEmptyOnPartlyDeclaredProperties\\Tests\\": "tests/"
         },
         "classmap": [
             "tests/data/"

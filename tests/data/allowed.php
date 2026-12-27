@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnUndeclaredProperties\Tests\data;
+namespace IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnPartlyDeclaredProperties\Tests\data;
 
 use stdClass;
 

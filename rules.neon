@@ -1,2 +1,2 @@
 rules:
-    - IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnUndeclaredProperties\NoIssetCoalesceOrEmptyOnUndeclaredPropertiesRule
+    - IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnPartlyDeclaredProperties\NoIssetCoalesceOrEmptyOnPartlyDeclaredPropertiesRule

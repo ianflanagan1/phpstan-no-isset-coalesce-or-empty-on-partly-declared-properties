@@ -2,20 +2,20 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnUndeclaredProperties\Tests;
+namespace IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnPartlyDeclaredProperties\Tests;
 
-use IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnUndeclaredProperties\NoIssetCoalesceOrEmptyOnUndeclaredPropertiesRule;
+use IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnPartlyDeclaredProperties\NoIssetCoalesceOrEmptyOnPartlyDeclaredPropertiesRule;
 use Override;
 use PHPStan\Node\Printer\ExprPrinter;
 use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 
 /**
- * @extends RuleTestCase<NoIssetCoalesceOrEmptyOnUndeclaredPropertiesRule>
+ * @extends RuleTestCase<NoIssetCoalesceOrEmptyOnPartlyDeclaredPropertiesRule>
  */
-final class NoIssetCoalesceOrEmptyOnUndeclaredPropertiesRuleTest extends RuleTestCase
+final class NoIssetCoalesceOrEmptyOnPartlyDeclaredPropertiesRuleTest extends RuleTestCase
 {
-    private const string DATA = 'IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnUndeclaredProperties\Tests\data\\';
+    private const string DATA = 'IanFlanagan\PhpstanRules\NoIssetCoalesceOrEmptyOnPartlyDeclaredProperties\Tests\data\\';
 
     public function test_each_construct_on_a_property_only_some_types_declare_is_reported(): void
     {
@@ -48,7 +48,7 @@ final class NoIssetCoalesceOrEmptyOnUndeclaredPropertiesRuleTest extends RuleTes
     #[Override]
     protected function getRule(): Rule
     {
-        return new NoIssetCoalesceOrEmptyOnUndeclaredPropertiesRule(
+        return new NoIssetCoalesceOrEmptyOnPartlyDeclaredPropertiesRule(
             self::getContainer()->getByType(ExprPrinter::class),
         );
     }
